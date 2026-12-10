@@ -6,6 +6,7 @@ title: Research
 nav: true
 nav_order: 2
 ---
+
 <!-- Look in _config.yml to adjust sorting and such-->
 
 <!-- _pages/publications.md -->
@@ -13,8 +14,6 @@ nav_order: 2
 <!-- Bibsearch Feature -->
 
 {% include bib_search.liquid %}
-
-
 
 <div class="publications">
 

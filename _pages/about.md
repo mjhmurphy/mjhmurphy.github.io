@@ -4,8 +4,6 @@ title: About
 permalink: /
 subtitle: Economics PhD Student at the University of Pennsylvania
 
-
-
 profile:
   align: right
   image: website_pic.jpg
@@ -13,7 +11,6 @@ profile:
   disc: false
   more_info: >
     <p>mjhm[at]sas.upenn.edu</p>
-
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: false # includes social icons at the bottom of the page
